@@ -11,7 +11,7 @@ const initialState = {
     { 
       'name': 'RentEaze',
       'description': 'RentEaze is a rental booking app that allows users to easily reserve visits of places for rent. Browse available listings, view details, check calendars and instantly book visits. Property owners can also publish and manage their rental listings, set rates and availability, and approve booking requests all through the intuitive app interface.',
-      'link': 'https://rent-eaze.onrender.com/',
+      'link': 'https://final-capstone-front-end-fq84.onrender.com',
       'github': 'https://github.com/Luffytaro22/final-capstone-front-end',
       'image': rentEaze,
       'tech': ['React.js', 'Redux', 'TailwindCSS', 'Ruby on Rails', 'JavaScript', 'Ruby', 'PostgreSQL'],
